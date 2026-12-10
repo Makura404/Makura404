@@ -3,6 +3,12 @@
 # *Cogito, ergo LARP.*
 ### I think, therefore I LARP.
 
+<div align="center">
+  <img src="assets/prometheus_ascii_banner (1).gif"
+       alt="Prometheus bringing fire, rendered as animated ASCII art"
+       width="100%">
+</div>
+
 *Building systems. Exploring intelligence. Questioning boundaries.*
 
 <img src="assets/prometheus_ascii_banner.gif" alt="Prometheus bringing fire, rendered as animated ASCII art" width="100%">
