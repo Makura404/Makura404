@@ -1,28 +1,28 @@
-# Cogito, ergo LARP.
+ <div align="center">
+
+# *Cogito, ergo LARP.*
 ### I think, therefore I LARP.
 
 *Building systems. Exploring intelligence. Questioning boundaries.*
 
-<div align="center">
-
-<img src="assets/prometheus_ascii_banner (1).gif" alt="Prometheus bringing fire, rendered as animated ASCII art" width="100%">
+<img src="assets/prometheus_ascii_banner.gif" alt="Prometheus bringing fire, rendered as animated ASCII art" width="100%">
 
 </div>
 
-![Animated Header](https://capsule-render.vercel.app/api?type=waving&color=0:09090f,45:17132b,100:312e81&height=220&section=header&text=MAKURA404&fontSize=65&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%2FML%20%7C%20Systems%20Research&descSize=16&descAlignY=60&descColor=c4b5fd)
+![Animated Header](https://capsule-render.vercel.app/api?type=waving&color=0:21150F,45:49301D,100:B58A45&height=220&section=header&text=MAKURA404&fontSize=65&fontColor=F4E7CE&animation=twinkling&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%2FML%20%7C%20Systems%20Research&descSize=16&descAlignY=60&descColor=D9B66F)
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate;AI%2FML+Enthusiast;Exploring+Multi-Agent+Systems;Turning+Ideas+Into+Working+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=D9B66F&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate;AI%2FML+Enthusiast;Exploring+Multi-Agent+Systems;Turning+Ideas+Into+Working+Systems)](https://git.io/typing-svg)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Makura404-18181b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Makura404)
-[![Profile Views](https://komarev.com/ghpvc/?username=Makura404&style=for-the-badge&color=6d28d9&label=PROFILE+VIEWS)](https://github.com/Makura404)
+[![GitHub](https://img.shields.io/badge/GitHub-Makura404-49301D?style=for-the-badge&logo=github&logoColor=F4E7CE)](https://github.com/Makura404)
+[![Profile Views](https://komarev.com/ghpvc/?username=Makura404&style=for-the-badge&color=B58A45&label=PROFILE+VIEWS)](https://github.com/Makura404)
 
 </div>
 
 ---
 
-## `01. About Me`
+## `I. About Me`
 
 Hello, fellow LARPers!
 
@@ -40,7 +40,7 @@ My areas of interest include:
 
 I value experimentation, interdisciplinary thinking, and understanding what happens beneath the abstractions we often take for granted.
 
-## `02. Current Research`
+## `II. Current Research`
 
 ### ATHENA / TRF
 
@@ -60,7 +60,7 @@ Current areas of exploration include:
 
 *More technical details will be shared as the research develops.*
 
-## `03. Projects`
+## `III. Projects`
 
 ### Healthcare & Machine Learning
 
@@ -84,7 +84,7 @@ I also explore backend development, application architecture, and collaborative 
 
 ---
 
-## `04. Tech Stack`
+## `IV. Tech Stack`
 
 ### Languages
 
@@ -106,7 +106,7 @@ I also explore backend development, application architecture, and collaborative 
 
 ---
 
-## `05. Beyond The Code`
+## `V. Beyond The Code`
 
 Outside programming, I'm interested in:
 
@@ -121,10 +121,12 @@ I believe engineering and creativity aren't opposites. Some of the most interest
 
 <div align="center">
 
-### `Think. Build. Experiment. Repeat.`
+### `Memento Cogitare.`
+
+*Think. Build. Experiment. Repeat.*
 
 *The interesting questions are usually the ones we haven't figured out how to ask yet.*
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:312e81,55:17132b,100:09090f&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:B58A45,55:49301D,100:21150F&height=120&section=footer)
 
 </div>
