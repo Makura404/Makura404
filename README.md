@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="assets/prometheus_ascii_banner(1).gif" alt="Prometheus bringing fire, rendered as animated ASCII art" width="100%">
+<img src="assets/prometheus_ascii_banner (1).gif" alt="Prometheus bringing fire, rendered as animated ASCII art" width="100%">
 
 </div>
 
